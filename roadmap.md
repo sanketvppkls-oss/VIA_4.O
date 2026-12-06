@@ -1,0 +1,7 @@
+- [x] Real AI answers in Chat and Code Mode via AI Gateway
+- [x] Phase 1: Model picker (live model list)
+- [x] Phase 1: Separate saved chats (this browser); Code Mode agent modes exist
+- [ ] Phase 3: Voice input and spoken replies
+- [ ] Phase 4: Accounts — deferred by user (no sign-in for now)
+- [ ] Phase 5: 2D/3D backgrounds library
+- [x] Phase 2: 3D Avatar Studio (no sign-in needed)
